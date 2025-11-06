@@ -1,0 +1,24 @@
+@media (max-width: 991px) {
+  .hero__item { height: 380px; }
+  .featured__item__pic { height: 240px; }
+  .banner__pic img { height: 280px; }
+}
+
+@media (max-width: 768px) {
+  .header__menu { display: none; }
+  .hero__item { height: 320px; }
+  .featured__item__pic { height: 210px; }
+  .banner__pic img { height: 220px; }
+  .blog__item__pic img { height: 200px; }
+  .header__logo img { height: 40px; }
+  .header__cart ul { gap: 10px; }
+}
+
+@media (max-width: 480px) {
+  .hero__item { height: 260px; }
+  .featured__item__pic { height: 180px; }
+  .banner__pic img { height: 180px; }
+  .blog__item__pic img { height: 170px; }
+  .section-title h2 { font-size: 22px; }
+  .featured__item__text h5 { font-size: 14px; }
+}
